@@ -49,6 +49,7 @@
 | [0199-binary-tree-right-side-view](https://github.com/VishistSingh/Leetcode_solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/VishistSingh/Leetcode_solutions/tree/master/0200-number-of-islands) |
 | [0210-course-schedule-ii](https://github.com/VishistSingh/Leetcode_solutions/tree/master/0210-course-schedule-ii) |
+| [0322-coin-change](https://github.com/VishistSingh/Leetcode_solutions/tree/master/0322-coin-change) |
 | [0463-island-perimeter](https://github.com/VishistSingh/Leetcode_solutions/tree/master/0463-island-perimeter) |
 | [0547-number-of-provinces](https://github.com/VishistSingh/Leetcode_solutions/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/VishistSingh/Leetcode_solutions/tree/master/0695-max-area-of-island) |
@@ -97,6 +98,7 @@
 | [0204-count-primes](https://github.com/VishistSingh/Leetcode_solutions/tree/master/0204-count-primes) |
 | [0213-house-robber-ii](https://github.com/VishistSingh/Leetcode_solutions/tree/master/0213-house-robber-ii) |
 | [0239-sliding-window-maximum](https://github.com/VishistSingh/Leetcode_solutions/tree/master/0239-sliding-window-maximum) |
+| [0322-coin-change](https://github.com/VishistSingh/Leetcode_solutions/tree/master/0322-coin-change) |
 | [0354-russian-doll-envelopes](https://github.com/VishistSingh/Leetcode_solutions/tree/master/0354-russian-doll-envelopes) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/VishistSingh/Leetcode_solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0463-island-perimeter](https://github.com/VishistSingh/Leetcode_solutions/tree/master/0463-island-perimeter) |
@@ -382,6 +384,7 @@
 | [0115-distinct-subsequences](https://github.com/VishistSingh/Leetcode_solutions/tree/master/0115-distinct-subsequences) |
 | [0198-house-robber](https://github.com/VishistSingh/Leetcode_solutions/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/VishistSingh/Leetcode_solutions/tree/master/0213-house-robber-ii) |
+| [0322-coin-change](https://github.com/VishistSingh/Leetcode_solutions/tree/master/0322-coin-change) |
 | [0354-russian-doll-envelopes](https://github.com/VishistSingh/Leetcode_solutions/tree/master/0354-russian-doll-envelopes) |
 | [0678-valid-parenthesis-string](https://github.com/VishistSingh/Leetcode_solutions/tree/master/0678-valid-parenthesis-string) |
 | [1143-longest-common-subsequence](https://github.com/VishistSingh/Leetcode_solutions/tree/master/1143-longest-common-subsequence) |
@@ -578,4 +581,12 @@
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/VishistSingh/Leetcode_solutions/tree/master/3934-smallest-unique-subarray) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/VishistSingh/Leetcode_solutions/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/VishistSingh/Leetcode_solutions/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
