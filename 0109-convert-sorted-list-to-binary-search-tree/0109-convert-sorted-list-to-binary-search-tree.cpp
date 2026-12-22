@@ -21,32 +21,28 @@
  */
 class Solution {
 public:
+  TreeNode* create(vector<int> &tree,int start,int end)
+  {
+      if(start>end)
+      return NULL;
+      
+      int mid=(start+end+1)/2 ;
+      
+      TreeNode* root=new TreeNode(tree[mid]);
+      
+      root->left=create(tree,start,mid-1);
+      root->right=create(tree,mid+1,end);
+      
+      return root;
+  }
     TreeNode* sortedListToBST(ListNode* head) {
-
-        if(head==NULL)
-        return NULL;
-        ListNode* slow=head;
-        ListNode* fast=head;
-        ListNode* prev=NULL;
-
-        while(fast!=NULL && fast->next!=NULL)
+         vector<int> tree;
+        while(head)
         {
-            prev=slow;
-            slow=slow->next;
-            fast=fast->next->next;
+            tree.push_back(head->val);
+            head=head->next;
         }
-
-        TreeNode* root=new TreeNode(slow->val);
-
-        if(prev != NULL)
-            prev->next = NULL;
-            
-          if(slow == head)
-            return root;
-
-
-     root->left=sortedListToBST(head);
-     root->right=sortedListToBST(slow->next);
-     return root;
+        
+        return create(tree,0,tree.size()-1);
     }
 };
