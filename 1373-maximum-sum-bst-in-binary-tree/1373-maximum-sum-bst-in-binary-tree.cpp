@@ -11,35 +11,46 @@
  */
 class Solution {
 public:
-int ans=0;
+class Box{
+    public :
+    bool bst;
+    int sum,min,max;
 
-    tuple<int,int,int> dfs(TreeNode* root)
+    Box()
     {
-        if(root==NULL)
-        return{INT_MAX,INT_MIN,0};
-
-        auto[lmin,lmax,lsum]=dfs(root->left);
-        auto[rmin,rmax,rsum]=dfs(root->right);
-
-        if(root->val>lmax && root->val <rmin)
-        {
-            int currsum=root->val+lsum+rsum;
-
-            ans=max(ans,currsum);
-            int minval=min(root->val,lmin);
-            int maxval=max(root->val,rmax);
-
-            return {minval,maxval,currsum};
-        }
-        else
-        {
-            int c1=max(lsum,rsum);
-            return{INT_MIN,INT_MAX,c1};
-        }
+        bst=1;
+        sum=0;
+        min=INT_MAX;
+        max=INT_MIN;
     }
+};
+Box* find(TreeNode* root,int &maxisum)
+{
+    if(!root)
+    return new Box(); 
+     
+   Box* l=find(root->left,maxisum);
+   Box* r=find(root->right,maxisum);
+
+   if(l->bst&&r->bst&&l->max<root->val&&r->min>root->val)
+   {
+    Box* temp=new Box();
+    temp->sum+=root->val+l->sum+r->sum;
+    temp->min=min(root->val,l->min);
+    temp->max=max(root->val,r->max);
+    maxisum=max(maxisum,temp->sum);
+    return temp;
+   }
+   else
+   {
+    l->bst=0;
+    return l;
+   }
+}
     int maxSumBST(TreeNode* root) {
-    
-     dfs(root);
-     return ans;
+        int maxisum=0;
+
+        find(root,maxisum);
+        return maxisum;
     }
 };
